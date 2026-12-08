@@ -1,0 +1,6 @@
+{
+  "name": "Ngeband",
+  "description": "Pangkalpinang Music Studio Booking & Monitoring System for musicians and studio administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
